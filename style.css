@@ -1,0 +1,632 @@
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --verde: #263d32;
+    --verde-claro: #385747;
+    --bege: #f1e7d3;
+    --terracota: #a65d42;
+    --marrom: #79543b;
+    --branco: #ffffff;
+    --texto: #343434;
+    --cinza: #777777;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-image:
+        linear-gradient(
+            rgba(20, 45, 34, 0.78),
+            rgba(20, 45, 34, 0.85)
+        ),
+        url("../estacao-fundo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #1d382d;
+
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =================================
+   CABEÇALHO E MENU
+================================= */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+    gap: 25px;
+}
+
+.inner-header {
+    position: relative;
+    background: var(--verde);
+}
+
+.logo {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+
+.logo span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #e7c69d;
+}
+
+.navbar a.active {
+    border-bottom: 2px solid #e7c69d;
+    padding-bottom: 5px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* =================================
+   PÁGINA INICIAL
+================================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20, 35, 27, 0.75),
+            rgba(20, 35, 27, 0.35),
+            rgba(20, 35, 27, 0.12)
+        ),
+        url("../estacao-fundo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 850px;
+    padding: 170px 7% 110px;
+    color: white;
+}
+
+.subtitle {
+    color: #c99b70;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 76px);
+    line-height: 1.12;
+    margin: 25px 0;
+    max-width: 800px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #e7c69d;
+}
+
+.hero p {
+    max-width: 590px;
+    font-size: 17px;
+    color: #f3f3f3;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--terracota);
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #85452f;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: var(--verde);
+}
+
+.hero-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 7%;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+/* =================================
+   PÁGINAS INTERNAS
+================================= */
+
+.page {
+    min-height: 80vh;
+}
+
+.page-banner {
+    background:
+        linear-gradient(
+            rgba(20, 45, 34, 0.75),
+            rgba(20, 45, 34, 0.80)
+        ),
+        url("../estacao-fundo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 150px 7% 85px;
+    text-align: center;
+    min-height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.page-banner h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.page-banner p {
+    color: #e5e5e5;
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* =================================
+   CONTEÚDO
+================================= */
+
+.content-section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 75px 6%;
+
+    background: rgba(250, 249, 246, 0.92);
+}
+
+.content-section h2 {
+    color: var(--verde);
+    font-size: 29px;
+    margin: 35px 0 15px;
+}
+
+.content-section h2:first-child {
+    margin-top: 0;
+}
+
+.content-section p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.content-image {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin: 30px 0;
+}
+
+/* =================================
+   TURISMO
+================================= */
+
+.tourism-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.tourism-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.tourism-card:hover {
+    transform: translateY(-7px);
+}
+
+.tourism-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tourism-card div {
+    padding: 22px;
+}
+
+.tourism-card h3 {
+    color: var(--verde);
+    margin-bottom: 10px;
+}
+
+.tourism-card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =================================
+   GALERIA
+================================= */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.gallery-grid figure {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.07);
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.gallery-grid figure:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-grid figcaption {
+    padding: 15px;
+    color: var(--verde);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.gallery-note {
+    margin-top: 30px;
+    font-size: 13px !important;
+    color: var(--cinza) !important;
+}
+
+/* =================================
+   CURIOSIDADES
+================================= */
+
+.fact-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-left: 4px solid var(--terracota);
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.fact-card h2 {
+    margin: 5px 0 12px;
+    font-size: 23px;
+}
+
+.fact-card p {
+    margin-bottom: 0;
+}
+
+.fact-number {
+    color: var(--terracota);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* =================================
+   CONTATO
+================================= */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    margin-top: 0;
+}
+
+.contact-form {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 35px;
+    border-radius: 9px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+}
+
+.contact-form label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--verde);
+    margin: 15px 0 7px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    background: #fafafa;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+    border-color: var(--terracota);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    margin-top: 20px;
+}
+
+.form-message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* =================================
+   RODAPÉ
+================================= */
+
+.footer {
+    background: #1c3026;
+    color: white;
+    padding: 28px 6%;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 1050px) {
+
+    .header {
+        padding: 22px 4%;
+    }
+
+    .navbar {
+        gap: 13px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        background: var(--verde);
+        padding: 20px;
+        border-radius: 6px;
+    }
+
+    .navbar.open {
+        display: flex;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        padding: 7px 0;
+    }
+
+    .tourism-grid,
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .hero-content {
+        padding: 180px 7% 100px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-banner {
+        padding: 100px 7% 65px;
+        min-height: 350px;
+    }
+
+    .tourism-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 22px;
+    }
+
+    .hero-footer {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+/* =================================
+   IMAGENS DA PÁGINA HISTÓRIA
+================================= */
+
+.history-image {
+    width: 100%;
+    margin: 35px 0;
+    overflow: hidden;
+    border-radius: 9px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.history-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.history-image:hover img {
+    transform: scale(1.03);
+}
+
+.history-image figcaption {
+    padding: 14px 18px;
+    color: var(--verde);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+@media (max-width: 550px) {
+    .history-image img {
+        height: 230px;
+    }
+}
+
+}
