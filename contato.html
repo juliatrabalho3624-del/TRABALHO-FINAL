@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Francisco Sá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header inner-header">
+    <a href="index.html" class="logo">
+        FRANCISCO SÁ
+        <span>MEMÓRIAS DA BAHIA-MINAS</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+    <nav class="navbar">
+        <a href="index.html">Início</a>
+        <a href="historia.html">História</a>
+        <a href="estacao.html">A Estação</a>
+        <a href="turismo.html">Turismo</a>
+        <a href="galeria.html">Fotos</a>
+        <a href="curiosidades.html">Curiosidades</a>
+        <a href="contato.html" class="active">Contato</a>
+    </nav>
+</header>
+
+<main class="page">
+
+    <section class="page-banner">
+        <span class="subtitle">FAÇA PARTE DESSA HISTÓRIA</span>
+        <h1>Entre em contato</h1>
+        <p>Compartilhe suas lembranças e ajude a preservar a memória da Bahia-Minas.</p>
+    </section>
+
+    <section class="content-section">
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h2>Vamos preservar essa história juntos?</h2>
+
+                <p>
+                    Você possui fotografias antigas, relatos
+                    familiares ou informações sobre a estação
+                    ferroviária? Sua contribuição pode ajudar
+                    a preservar a memória da comunidade.
+                </p>
+
+                <p>
+                    Preencha o formulário ao lado para compartilhar
+                    sua mensagem.
+                </p>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+
+                <label for="nome">Seu nome</label>
+                <input type="text" id="nome" name="nome"
+                       placeholder="Digite seu nome" required>
+
+                <label for="email">Seu e-mail</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Digite seu e-mail" required>
+
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="assunto" required>
+                    <option value="">Selecione um assunto</option>
+                    <option value="historia">Informação histórica</option>
+                    <option value="fotografia">Fotografias antigas</option>
+                    <option value="turismo">Informações turísticas</option>
+                    <option value="outro">Outro assunto</option>
+                </select>
+
+                <label for="mensagem">Sua mensagem</label>
+                <textarea id="mensagem" name="mensagem"
+                          rows="6"
+                          placeholder="Conte sua história..."
+                          required></textarea>
+
+                <button type="submit" class="btn-primary">
+                    Enviar mensagem
+                </button>
+
+                <p id="form-message" class="form-message"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Francisco Sá — Memórias da Bahia-Minas</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
